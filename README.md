@@ -1,12 +1,14 @@
 ### Olá, sou o Geraldo Carvalho👋 
 
-Atualmente estudando Engenharia Elétrica e tecnologias de programação.
+Engenharia Elétrica e tecnologias de programação.
 
+<!--
 <div style="display:inline_block">
 <img src="https://github-readme-stats.vercel.app/api?username=geraldoneto7&theme=blue-green" align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=geraldoneto7&theme=blue-green" align="center">
 </div>
 <hr>
+-->
 
 <div style="display:inline_block">
   <img align="center" alt="PYTHON" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white">
